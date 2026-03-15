@@ -1,0 +1,15 @@
+<svg width="331" height="196" viewBox="0 0 331 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_46_47429)">
+<path d="M-90 -28L13.241 7.87525C30.2482 13.7851 48.7518 13.7851 65.759 7.87525L142.741 -18.8752C159.748 -24.7851 178.252 -24.7851 195.259 -18.8752L272.241 7.87525C289.248 13.7851 307.752 13.7851 324.759 7.87525L428 -28" stroke="#F7F9FA" stroke-width="24" stroke-linecap="round"/>
+<path d="M-90 41L13.241 76.8752C30.2482 82.7851 48.7518 82.7851 65.759 76.8752L142.741 50.1248C159.748 44.2149 178.252 44.2149 195.259 50.1248L272.241 76.8752C289.248 82.7851 307.752 82.7851 324.759 76.8752L428 41" stroke="#F7F9FA" stroke-width="24" stroke-linecap="round"/>
+<path d="M-90 110L13.241 145.875C30.2482 151.785 48.7518 151.785 65.759 145.875L142.741 119.125C159.748 113.215 178.252 113.215 195.259 119.125L272.241 145.875C289.248 151.785 307.752 151.785 324.759 145.875L428 110" stroke="#F7F9FA" stroke-width="24" stroke-linecap="round"/>
+<path d="M-90 179L13.241 214.875C30.2482 220.785 48.7518 220.785 65.759 214.875L142.741 188.125C159.748 182.215 178.252 182.215 195.259 188.125L272.241 214.875C289.248 220.785 307.752 220.785 324.759 214.875L428 179" stroke="#F7F9FA" stroke-width="24" stroke-linecap="round"/>
+</g>
+<defs>
+<filter id="filter0_f_46_47429" x="-104.003" y="-42.0039" width="546.006" height="275.312" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_46_47429"/>
+</filter>
+</defs>
+</svg>

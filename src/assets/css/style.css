@@ -1,0 +1,30 @@
+.border-test{
+    border: 2px solid red;
+}
+
+.spinning-loader {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.card-border {
+  border: 1px solid #E1E6ED
+}
+
+html,body{
+  overflow-x: hidden;
+}
+
+html {
+  scrollbar-gutter: stable both-edges;
+}
+
+body { overflow-y: hidden }
